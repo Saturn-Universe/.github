@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/Saturn-Universe/.github/main/profile/assets/saturn-universe-wordmark.png" width="420" alt="Saturn Universe">
+  <img src="https://raw.githubusercontent.com/Saturn-Universe/.github/main/profile/assets/saturn-universe-banner.png" width="1728" alt="Saturn Universe">
 </h1>
 
 Saturn 是一套在本地运行的多智能体运行时。按任务选择 Mode，就能用它管理 CTF 赛事记录，或把本地资料整理成可回查来源的知识库。
